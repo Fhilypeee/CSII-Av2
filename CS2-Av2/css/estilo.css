@@ -1,4 +1,152 @@
-body{
-    justify-content: center;
-    align-items:center;
+/* Festival Starlyne — estilos principais */
+:root {
+    --cor-fundo: #f7f3f8;
+    --cor-superficie: #ffffff;
+    --cor-texto: #292333;
+    --cor-secundaria: #6e6478;
+    --cor-destaque: #8b3d78;
+    --cor-destaque-hover: #702e60;
+    --cor-borda: #e5dce8;
+    --sombra: 0 12px 35px rgba(48, 28, 54, 0.09);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+    min-height: 100vh;
+    background: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+h2 {
+    max-width: 850px;
+    margin: 0 auto 24px;
+    color: var(--cor-destaque);
+    text-align: center;
+    font-size: clamp(1.35rem, 3vw, 2rem);
+    line-height: 1.25;
+}
+
+form {
+    width: min(100%, 850px);
+    margin: 0 auto;
+    padding: clamp(22px, 4vw, 42px);
+    background: var(--cor-superficie);
+    border: 1px solid var(--cor-borda);
+    border-radius: 18px;
+    box-shadow: var(--sombra);
+}
+
+h3 {
+    margin: 30px 0 18px;
+    padding-bottom: 9px;
+    color: var(--cor-destaque);
+    font-size: 1.15rem;
+    border-bottom: 2px solid var(--cor-borda);
+}
+
+h3:first-child {
+    margin-top: 0;
+}
+
+label {
+    display: inline-block;
+    margin: 12px 8px 6px 0;
+    color: var(--cor-texto);
+    font-size: 0.94rem;
+    font-weight: 600;
+}
+
+input:not([type="checkbox"]):not([type="file"]):not([type="submit"]),
+select,
+textarea {
+    display: inline-block;
+    width: 100%;
+    min-height: 44px;
+    margin: 0 0 12px;
+    padding: 10px 12px;
+    color: var(--cor-texto);
+    background: #fff;
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+    font: inherit;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input[type="file"] {
+    display: block;
+    width: 100%;
+    margin: 5px 0 14px;
+    padding: 10px;
+    background: #fbf9fc;
+    border: 1px dashed #cbb9cf;
+    border-radius: 8px;
+    font: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--cor-destaque);
+    box-shadow: 0 0 0 3px rgba(139, 61, 120, 0.13);
+}
+
+input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    margin: 0 8px 0 0;
+    accent-color: var(--cor-destaque);
+    vertical-align: middle;
+}
+
+input[type="submit"] {
+    display: block;
+    width: 100%;
+    min-height: 48px;
+    margin-top: 22px;
+    padding: 12px 20px;
+    color: #fff;
+    background: var(--cor-destaque);
+    border: 0;
+    border-radius: 9px;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+input[type="submit"]:hover {
+    background: var(--cor-destaque-hover);
+    transform: translateY(-1px);
+}
+
+input[type="submit"]:focus-visible {
+    outline: 3px solid rgba(139, 61, 120, 0.3);
+    outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 24px 12px;
+    }
+
+    form {
+        padding: 20px 16px;
+        border-radius: 13px;
+    }
+
+    label {
+        margin-top: 9px;
+    }
+
+    h3 {
+        font-size: 1.05rem;
+    }
 }
