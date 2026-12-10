@@ -365,3 +365,37 @@ button[type="submit"] span {
         animation-iteration-count: 1 !important;
     }
 }
+
+
+/* Retorno do envio do formulário */
+.mensagem-status {
+    display: none;
+    margin: 18px 0 0;
+    padding: 13px 15px;
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    font-size: .9rem;
+}
+
+.mensagem-status:not(:empty) {
+    display: block;
+}
+
+.mensagem-status[data-type="sucesso"] {
+    border-color: #b7dfc4;
+    background: #f0faf3;
+    color: #176b36;
+}
+
+.mensagem-status[data-type="erro"] {
+    border-color: #f0c2bd;
+    background: #fff5f4;
+    color: var(--erro);
+}
+
+button[type="submit"]:disabled {
+    opacity: .7;
+    cursor: wait;
+    transform: none;
+    box-shadow: none;
+}
