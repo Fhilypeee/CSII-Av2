@@ -146,9 +146,8 @@ form.addEventListener('submit', async (event) => {
       throw new Error(`Os arquivos foram enviados, mas não foi possível registrar a inscrição. ${error.message}`);
     }
 
-    form.reset();
-    showMessage('Inscrição enviada com sucesso! Obrigado por participar do Festival Starlyne.', 'sucesso');
-    statusMessage.focus();
+    // O redirecionamento só acontece depois que o Supabase confirma o INSERT.
+    window.location.assign('/sucesso.html');
   } catch (error) {
     console.error('Erro no envio da inscrição:', error);
     showMessage(error instanceof Error ? error.message : 'Ocorreu um erro inesperado. Tente novamente.', 'erro');
